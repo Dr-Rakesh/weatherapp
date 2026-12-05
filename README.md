@@ -1,4 +1,4 @@
-🌦️ #WeatherSphere
+# 🌦️ WeatherSphere
 
 A modern, lightweight weather dashboard built with FastAPI and Tailwind CSS. WeatherSphere provides real-time meteorological data and geocoding without requiring any API keys, making it the perfect "zero-config" weather utility.
 
