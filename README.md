@@ -22,3 +22,23 @@ text
 │   └── templates/       # HTML files (Jinja2)
 └── requirements.txt     # Dependency list
 
+.
+├── main.py
+├── requirements.txt
+└── app/
+    ├── __init__.py
+    ├── config.py
+    ├── api/
+    │   └── routes.py
+    ├── core/
+    │   └── weather_codes.py
+    ├── models/
+    │   └── weather.py
+    ├── services/
+    │   ├── geo_service.py
+    │   └── weather_service.py
+    ├── static/
+    │   └── css/
+    │       └── style.css
+    └── templates/
+        └── index.html
